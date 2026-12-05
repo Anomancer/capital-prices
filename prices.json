@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "crypto": {
+    "id": "VII",
+    "name": {
+      "fi": "Hajautettu todellisuus",
+      "en": "Decentralized reality"
+    },
+    "capitalCents": 10000,
+    "assets": [
+      {
+        "id": "CRYPTO:BTC",
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "providerId": "bitcoin",
+        "currency": "EUR",
+        "budgetCents": 2000
+      },
+      {
+        "id": "CRYPTO:ETH",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "providerId": "ethereum",
+        "currency": "EUR",
+        "budgetCents": 2000
+      },
+      {
+        "id": "CRYPTO:SOL",
+        "name": "Solana",
+        "symbol": "SOL",
+        "providerId": "solana",
+        "currency": "EUR",
+        "budgetCents": 2000
+      },
+      {
+        "id": "CRYPTO:LINK",
+        "name": "Chainlink",
+        "symbol": "LINK",
+        "providerId": "chainlink",
+        "currency": "EUR",
+        "budgetCents": 2000
+      },
+      {
+        "id": "CRYPTO:XMR",
+        "name": "Monero",
+        "symbol": "XMR",
+        "providerId": "monero",
+        "currency": "EUR",
+        "budgetCents": 2000
+      }
+    ]
+  },
+  "days": [
+    {
+      "date": "2026-12-05",
+      "prices": {
+        "CRYPTO:BTC": {
+          "price": 41860.3345856701,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-05T00:00:00.000Z"
+        },
+        "CRYPTO:ETH": {
+          "price": 1310.06709573504,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-05T00:00:00.000Z"
+        },
+        "CRYPTO:LINK": {
+          "price": 6.94626710325216,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-05T00:00:00.000Z"
+        },
+        "CRYPTO:SOL": {
+          "price": 53.0738220640462,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-05T00:00:00.000Z"
+        },
+        "CRYPTO:XMR": {
+          "price": 259.336634759411,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-05T00:00:00.000Z"
+        }
+      }
+    }
+  ],
+  "control": {
+    "method": "random-subset-of-24-thematic-listings",
+    "selectedOn": "2026-12-05",
+    "seed": "79cd22cb94c07a3edb256f7cc6b7bd2a1858b4e0dc83ffe1adc02a204c4e3971",
+    "algorithm": "ascending SHA-256 of seed:SYMBOL, first six; no rerolls",
+    "universe": [
+      "AKAM",
+      "CVLT",
+      "DELL",
+      "ETN",
+      "FFIV",
+      "GEN",
+      "HO",
+      "HPE",
+      "IBM",
+      "IOS",
+      "LAES",
+      "LR",
+      "MCHP",
+      "MTRS",
+      "NTAP",
+      "NTNX",
+      "OVH",
+      "PRY",
+      "QLYS",
+      "RMBS",
+      "STM",
+      "SU",
+      "TENB",
+      "VRT"
+    ],
+    "selectedIds": [
+      "XNYS:US92537N1081:USD",
+      "XNYS:US42824C1099:USD",
+      "XNYS:US24703L2025:USD",
+      "XPAR:FR0010307819:EUR",
+      "XNAS:US6687711084:USD",
+      "XNAS:VGG794831062:USD"
+    ]
+  }
+}
