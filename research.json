@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "portfolio": "IV",
+  "method": "rounded-eur-portfolio-aggregate",
+  "source": "MarketParquet / ECB",
+  "inception": "2026-12-04",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "valueCents": 10000
+    }
+  ]
+}
