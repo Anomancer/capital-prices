@@ -530,6 +530,46 @@
           "observedAt": "2026-12-16T00:00:00.000Z"
         }
       }
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "CRYPTO:BTC": {
+          "price": 41193.3408072396,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-17T00:00:00.000Z"
+        },
+        "CRYPTO:ETH": {
+          "price": 1270.26621745597,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-17T00:00:00.000Z"
+        },
+        "CRYPTO:LINK": {
+          "price": 6.49661003902195,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-17T00:00:00.000Z"
+        },
+        "CRYPTO:SOL": {
+          "price": 50.7671377840625,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-17T00:00:00.000Z"
+        },
+        "CRYPTO:XMR": {
+          "price": 322.317864339711,
+          "fx": 1,
+          "splitFactor": 1,
+          "source": "Coin Metrics Community · CC BY-NC 4.0 (EUR reference rate)",
+          "observedAt": "2026-12-17T00:00:00.000Z"
+        }
+      }
     }
   ],
   "control": {
